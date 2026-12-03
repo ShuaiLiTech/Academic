@@ -1,26 +1,24 @@
 # Shuai Li academic homepage
 
-This is a starter GitHub Pages site generated from a CV. It is a static website, so it only needs `index.html` and `style.css`.
+A static two-page site for GitHub Pages. No build step is needed.
 
-## Publish on GitHub Pages
+## Files
 
-1. Create a GitHub repository named `YOUR-GITHUB-USERNAME.github.io`.
-2. Upload `index.html` and `style.css` to the repository root.
-3. Go to **Settings > Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/root`, then save.
-6. Visit `https://YOUR-GITHUB-USERNAME.github.io` after GitHub finishes deploying.
-
-## CV PDF
-
-The generated page does not include the original CV PDF because it contains personal contact details. To add a public CV:
-
-1. Create an `assets` folder.
-2. Add a redacted file at `assets/Shuai_Li_CV.pdf`.
-3. In `index.html`, uncomment the `Download CV` link in the hero section.
+- `index.html`: Home page (photo, research statement, background, selected awards)
+- `research.html`: Research page (working papers and publications, each with a one-sentence summary)
+- `style.css`: Shared styles (Georgia Tech navy and gold, Newsreader and Instrument Sans from Google Fonts)
+- `assets/shuai-li.jpg`: Portrait, taken from the Google Scholar profile (205 x 256 px). Replace it with a larger photo of the same name for a sharper image on high-resolution screens.
+- `assets/favicon.svg`: Browser tab icon
+- `assets/Shuai_Li_CV.pdf`: CV linked from the navigation bar and the home page
 
 ## Editing
 
-- Update text directly in `index.html`.
-- Update colors and spacing in `style.css`.
-- Add a headshot by saving an image in `assets/` and inserting an `<img>` tag in the hero section.
+- Text: edit `index.html` and `research.html` directly.
+- Papers: in `research.html`, copy one `<li class="paper">` block and edit it. Add `awarded` to its class to show the gold bar used for award-winning papers. A comment at the top of the paper list shows how to add an expandable abstract.
+- Colors and fonts: change the variables at the top of `style.css`.
+
+## Publishing on GitHub Pages
+
+1. Push these files to the repository's `main` branch.
+2. In **Settings > Pages**, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`.
+3. The site appears at `https://<username>.github.io/<repository>/`. To serve it at `https://<username>.github.io/` instead, name the repository `<username>.github.io`.
